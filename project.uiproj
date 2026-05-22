@@ -1,0 +1,6 @@
+{
+  "Name": "Meridian Email Processor",
+  "ProjectType": "Process",
+  "Description": "Robotic Enterprise Framework",
+  "MainFile": "Main.xaml"
+}
